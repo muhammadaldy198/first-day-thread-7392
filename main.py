@@ -13,6 +13,7 @@ OUT = pathlib.Path("/output/entry.txt")
 
 
 def build() -> str:
+    # Gate: /output/entry.txt is UTF-8 text of 1 to 140 characters, one line.
     assert 1 <= len(LINE) <= 140, len(LINE)
     assert "\n" not in LINE and LINE.strip() == LINE
     assert "\r" not in LINE
